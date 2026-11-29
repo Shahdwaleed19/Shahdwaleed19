@@ -132,16 +132,6 @@ ORDER  BY passion_level DESC;   -- spoiler: they're all MAX
 
 </details>
 
-<details>
-<summary><b>✦ Portfolio Website — Features</b></summary>
-<br/>
-
-- Personal portfolio hosted on **GitHub Pages**
-- About, skills, experience, education and contact sections
-- 🔗 Live: [shahdwaleed19.github.io/Portfolio-](https://shahdwaleed19.github.io/Portfolio-/)
-
-</details>
-
 ---
 
 ## 🎓 Education & Certifications
