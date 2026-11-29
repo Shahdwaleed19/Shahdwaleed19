@@ -167,9 +167,6 @@ ORDER  BY passion_level DESC;   -- spoiler: they're all MAX
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Shahdwaleed19&show_icons=true&hide_border=true&bg_color=140e26&title_color=f5a35c&icon_color=c9b8ff&text_color=e8dcff&ring_color=f5a35c" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shahdwaleed19&layout=compact&hide_border=true&bg_color=140e26&title_color=f5a35c&text_color=e8dcff" alt="Top languages"/>
-
 <img src="https://streak-stats.demolab.com?user=Shahdwaleed19&hide_border=true&background=140e26&ring=f5a35c&fire=f5a35c&currStreakLabel=f5a35c&sideLabels=c9b8ff&dates=8d7ae0&currStreakNum=e8dcff&sideNums=e8dcff&stroke=6252b8" alt="GitHub streak"/>
 
 </div>
