@@ -100,14 +100,26 @@ ORDER  BY passion_level DESC;   -- spoiler: they're all MAX
 
 <table>
 <tr>
+<td width="50%"><a href="https://github.com/Ahmedalihasaballah/sentinel-dq-telecom"><img src="assets/card_sentinel.png" alt="Sentinel DQ Telecom" width="100%"/></a></td>
 <td width="50%"><a href="https://github.com/Shahdwaleed19/sql-datawarehouse-project"><img src="assets/card_dw.png" alt="SQL Data Warehouse" width="100%"/></a></td>
-<td width="50%"><a href="https://github.com/Shahdwaleed19/BankingProject"><img src="assets/card_bank.png" alt="Bank Marketing Pipeline" width="100%"/></a></td>
 </tr>
 <tr>
+<td width="50%"><a href="https://github.com/Shahdwaleed19/BankingProject"><img src="assets/card_bank.png" alt="Bank Marketing Pipeline" width="100%"/></a></td>
 <td width="50%"><a href="https://github.com/Shahdwaleed19/DEPI-project"><img src="assets/card_depi.png" alt="DEPI Data Project" width="100%"/></a></td>
-<td width="50%"><a href="https://shahdwaleed19.github.io/Portfolio-/"><img src="assets/card_web.png" alt="Portfolio Website" width="100%"/></a></td>
 </tr>
 </table>
+
+<details>
+<summary><b>✦ Sentinel DQ Telecom — Features & technical highlights</b></summary>
+<br/>
+
+- **Change data capture**: Postgres (CRM + Billing) streamed with **Debezium** into **Kafka**
+- **Databricks lakehouse**: Bronze → quality gate → Silver, with bad rows sent to **quarantine**
+- **Data contracts** (YAML) define the quality rules, plus **SCD Type 2** history tracking
+- **dbt** models, **Airflow** orchestration and a **Power BI** dashboard
+- Duplicate-customer detection with a human **review app**, plus automated tests and runbooks
+
+</details>
 
 <details>
 <summary><b>✦ SQL Data Warehouse — Features & technical highlights</b></summary>
@@ -129,16 +141,6 @@ ORDER  BY passion_level DESC;   -- spoiler: they're all MAX
 - Raw data stored in **HDFS**, cleaned and transformed with **PySpark**
 - Loaded into a **Hive** staging table, then a Hive data warehouse modeled as a **star schema**
 - SQL analytics on marketing campaign performance
-
-</details>
-
-<details>
-<summary><b>✦ Portfolio Website — Features</b></summary>
-<br/>
-
-- Personal portfolio hosted on **GitHub Pages**
-- About, skills, experience, education and contact sections
-- 🔗 Live: [shahdwaleed19.github.io/Portfolio-](https://shahdwaleed19.github.io/Portfolio-/)
 
 </details>
 
