@@ -101,11 +101,11 @@ ORDER  BY passion_level DESC;   -- spoiler: they're all MAX
 <table>
 <tr>
 <td width="50%"><a href="https://github.com/Ahmedalihasaballah/sentinel-dq-telecom"><img src="assets/card_sentinel.png" alt="Sentinel DQ Telecom" width="100%"/></a></td>
-<td width="50%"><a href="https://github.com/Shahdwaleed19/sql-datawarehouse-project"><img src="assets/card_dw.png" alt="SQL Data Warehouse" width="100%"/></a></td>
+<td width="50%"><a href="https://github.com/Shahdwaleed19/sql-datawarehouse-project"><img src="assets/card_dw_v2.png" alt="SQL Data Warehouse" width="100%"/></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://github.com/Shahdwaleed19/BankingProject"><img src="assets/card_bank.png" alt="Bank Marketing Pipeline" width="100%"/></a></td>
-<td width="50%"><a href="https://github.com/Shahdwaleed19/DEPI-project"><img src="assets/card_depi.png" alt="DEPI Data Project" width="100%"/></a></td>
+<td width="50%"><a href="https://github.com/Shahdwaleed19/BankingProject"><img src="assets/card_bank_v2.png" alt="Bank Marketing Pipeline" width="100%"/></a></td>
+<td width="50%"><a href="https://github.com/Shahdwaleed19/DEPI-project"><img src="assets/card_depi_v2.png" alt="DEPI Data Project" width="100%"/></a></td>
 </tr>
 </table>
 
