@@ -105,7 +105,6 @@ ORDER  BY passion_level DESC;   -- spoiler: they're all MAX
 </tr>
 <tr>
 <td width="50%"><a href="https://github.com/Shahdwaleed19/DEPI-project"><img src="assets/card_depi.png" alt="DEPI Data Project" width="100%"/></a></td>
-<td width="50%"><a href="https://shahdwaleed19.github.io/Portfolio-/"><img src="assets/card_web.png" alt="Portfolio Website" width="100%"/></a></td>
 </tr>
 </table>
 
